@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <style>
+        body{
+            background-color: rgb(250, 235, 203);
+        }
+        .leftside{
+            position: absolute;
+            background-color: none;
+            height: 750px;
+            width: 600px;
+            background-color: none;
+            margin: 160px 380px;
+        }
+        .rightside{
+            position: absolute;
+            height: 600px;
+            width: 500px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 5px black;
+            background-color: rgb(251, 251, 243);
+            margin: 150px 1000px;
+            margin-right: 130px;
+        }
+        .big{
+            font-size: 50px;
+            color: black;
+            font-family: 'Poppins', sans-serif;
+        }
+        .small{
+            font-size: 15px;
+            font-family: 'Poppins', sans-serif;
+            color: rgb(102, 104, 105);
+        }
+        h1{
+            font-size: 20px;
+            opacity: 0.9;
+            font-family: 'Poppins', sans-serif;
+            color: rgb(25, 28, 31);
+        }
+        input{
+            height: 40px;
+            width: 350px;
+            font-size: 18px;
+            margin-left: 65px;
+            border-radius: 8px;
+            border: 2px solid rgb(134, 129, 129);
+        }
+        .label{
+            margin: 50px 0 0 65px;
+            color: rgb(77, 75, 75);
+            font-size: 17px;
+        }
+        .messagebox{
+            height: 180px;
+            width: 330px;
+            font-size: 19px;
+            padding: 0 13px;
+            padding-top: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-left: 65px;
+            border-radius: 15px;
+            border: 2px solid rgb(140, 143, 145);
+        }
+    </style>
+</head>
+<body>
+    <div class="leftside">
+        <p class="small">CONTACT US</p>
+        <h1 class="big"><b>Discover India</b><br><b>like never before.</b></h1><br><br><br>
+        <p class="small">
+            EMAIL
+        </p>
+        <h1><b>info@gmail.com</b></h1>
+        <h1><b>support@gmail.com</b></h1><br>
+        <p class="small">
+            PHONE
+        </p>
+        <h1>
+            <b>+1 848 4125 690</b> <br>
+            <b>+1 848 4125 659</b>
+        </h1>
+    </div>
+    <div class="rightside">
+        <form action="">
+            <h1 class="label">Name</h1>
+            <input type="text" placeholder="👤 Enter your name">
+            <h1 class="label">Email Adress</h1>
+            <input type="email" placeholder="✉️ Enter your email adress" required>
+            <h1 class="label">Message</h1>
+            <textarea name="" class="messagebox" placeholder="Write message" required></textarea><br> <br>
+            <button 
+            style="margin-left: 65px; height: 38px; width: 120px; background-color: blue; color: white; font-size: 15px; border: none; border-radius: 8px;">
+            Send Message
+            </button>
+        </form>
+    </div>
+</body>
+</html>
